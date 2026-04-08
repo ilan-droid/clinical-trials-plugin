@@ -1,0 +1,24 @@
+{
+  "name": "clinical-trials-marketplace",
+  "owner": {
+    "name": "Ilan Jud",
+    "email": "ilan@newcolloquy.com"
+  },
+  "metadata": {
+    "description": "A clinical trials assistant skill that helps patients and caregivers find, understand, and assess clinical trials from ClinicalTrials.gov."
+  },
+  "plugins": [
+    {
+      "name": "clinical-trials",
+      "source": "./plugins/clinical-trials",
+      "description": "Helps patients and caregivers find and understand clinical trials from ClinicalTrials.gov using plain language.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ilan Jud",
+        "email": "ilan@newcolloquy.com"
+      },
+      "category": "healthcare",
+      "tags": ["clinical-trials", "healthcare", "patients", "caregivers", "research"]
+    }
+  ]
+}

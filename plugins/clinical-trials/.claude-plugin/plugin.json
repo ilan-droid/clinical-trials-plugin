@@ -1,0 +1,12 @@
+{
+  "name": "clinical-trials",
+  "description": "Helps patients and caregivers find and understand clinical trials from ClinicalTrials.gov using plain language.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ilan Jud",
+    "email": "ilan@newcolloquy.com"
+  },
+  "homepage": "https://github.com/ilan-droid/clinical-trials-plugin",
+  "license": "MIT",
+  "keywords": ["clinical-trials", "healthcare", "patients", "caregivers"]
+}
